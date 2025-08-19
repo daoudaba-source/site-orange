@@ -1,0 +1,306 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+.head {
+    /* height: 50px; */
+    display: flex;
+    flex-wrap: nowrap;
+    /* align-items: center; */
+}
+
+.barre {
+    border: 5px solid #F58027;
+    height: 20px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    cursor: auto;
+    outline: none;
+
+}
+
+#alli {
+    display: flex;
+    white-space: nowrap;
+    align-items: center;
+    /* font-weight: bold; */
+    font-size: 1.3rem;
+
+}
+
+.illa {
+    margin-right: 25px;
+
+}
+
+
+#alli {
+    margin: 0px;
+}
+
+
+.head a {
+    color: #F58027;
+    text-decoration-line: none;
+    font-size: 1.2rem;
+}
+
+
+#mec {
+    background: #F58027;
+    white-space: nowrap;
+    padding: 10px;
+    color: white;
+}
+
+.titi {
+    position: sticky;
+    background: white;
+    top: 0px;
+}
+
+
+.toto li a {
+    text-decoration: none;
+    color: black;
+    font-size: bold;
+    font-weight: 900;
+    gap: 10px;
+    margin: 0 10px;
+ 
+
+
+}
+
+main nav div ul {
+    list-style: none;
+    text-decoration: none;
+    text-size-adjust: 0.4rem;
+    letter-spacing: 0.1rem;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 1.1rem;
+
+    color: black;
+}
+
+.head {}
+
+.cadre {
+    border: solid black;
+    white-space: nowrap;
+    padding: 10px;
+    /* gap: 10px;  */
+    text-decoration: none;
+    color: black;
+    justify-content: space-between;
+
+
+}
+
+.page {
+    min-height: 150px;
+    background: rgb(227, 227, 227);
+    margin: 0 1px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    padding: 0 20px;
+
+
+}
+
+.pages {
+    display: flex;
+    align-items: center;
+    margin: 0 35px;
+}
+
+
+.maudio {
+    text-align: center;
+}
+
+#audio {
+    /* background: #F58027; */
+}
+
+.road {
+    display: flex;
+    margin: 50px;
+}
+
+.road div {
+    border: 1px solid rgb(0, 0, 0,100);
+     border-top: none;
+    border-right: none;
+    border-left: none;
+}
+
+.audio {
+    background: black;
+    min-height: 125px;
+    color: white;
+    display: flex;
+    text-align: center;
+
+    margin: 60px 0 0 0;
+    /* vertical-align: middle; */
+    font-size: 1.2rem;
+    font-weight: bold;
+
+
+
+    /* }
+.audio .audion{
+    text-align: center;
+    vertical-align: middle; */
+}
+
+.noubo {
+    min-height: 600px;
+    /* background: black; */
+    display: flex;
+    justify-content: space-between;
+    margin: 30px 0 0 0;
+
+}
+
+.strong {
+    font-size: 2rem;
+}
+
+
+.noubo .prin .prinle {
+    /* background: url(./pub.png) center/cover no-repeat ; */
+    width: 800px;
+    padding: 0 0 0 0;
+}
+
+.prinle {
+    background: black;
+    display: flex;
+    color: white;
+    width: 500px;
+    height: 484px;
+    font-size: 1, 2rem;
+    text-align: center/middle;
+    align-items: center;
+    /* white-space: nowrap;  */
+
+}
+
+.pron {
+    margin: 0px 0 0 0;
+}
+
+#toi {
+    border: solid white;
+    text-decoration: none;
+    color: white;
+
+
+}
+
+
+.last {
+    padding: 0 0 0 0;
+    display: flex;
+    justify-content: space-between;
+    
+    vertical-align: ;
+    font-weight: bold;
+
+}
+
+.last div ul li {
+    list-style: none;
+    font-size: 1.4rem;
+    padding: 0;
+    text-decoration: none;
+    text-align: left;
+    gap: 20px;
+    vertical-align: middle;
+    padding: 15px;
+    /* border: solid black ; */
+    /* text-decoration: underline; */
+    border: 0.5px solid black;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+
+
+}
+
+.meme {
+    border: 1px solid black;
+    border-radius: 5px;
+    width: 25%;
+    text-align: center;
+    margin: 10px;
+    padding: 0;
+    /* padding: 20px; */
+
+
+}
+
+.meme div ul li {
+    text-align: left;
+    border: 1px solid black;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+     padding: : 0;
+
+   
+
+
+}
+
+.meme div p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 0px;
+
+}
+
+.noubo {
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.meme div ul li a {
+    text-align: center;
+    text-decoration: none;
+    color: black;
+    gap: 25%;
+    font-weight: normal;
+    font-size: inherit;
+
+}
+
+.meme div ul li {
+    text-align: left;
+    padding-inline-start: 0;
+    
+}
+.meme div ul{
+    padding-inline-start: 0px;
+    padding: 20px;
+}
+
+
+.links {
+    text-decoration: none;
+
+    color: #F58027;
+    font-size: 1.3rem;
+
+}
+
+.last .meme {
+    min-height: 250px;
+}
